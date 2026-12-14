@@ -2,9 +2,9 @@ name: Jekyll site CI
 
 on:
   push:
-    branches: [ "cominveImport" ]
+    branches: [ "COMINVE S.A.C." ]
   pull_request:
-    branches: [ "cominveImport" ]
+    branches: [ "COMINVE S.A.C." ]
 
 jobs:
   build:
